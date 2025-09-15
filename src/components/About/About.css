@@ -1,0 +1,19 @@
+html{
+        scroll-behavior: smooth;
+    }
+      
+
+.abt-heading{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 600;
+}
+.abt-para{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 400;
+    color: red;
+}
+#about{
+    width: 100vw;
+}
